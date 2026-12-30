@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cloudy hair styling powder</title>
+  <meta name="description" content="cloudy hair styling powder: surfer texture, all-day hold and a natural matte finish from four transparent ingredients. Join the waitlist.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Inter is only a fallback for devices without SF Pro (Windows, Android). Apple devices use SF Pro. -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="hero-3b2.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="wordmark" href="#introduction" aria-label="cloudy, back to top">
+        cloudy
+      </a>
+
+      <div class="section-menu">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-label">Sections</span>
+          <svg class="chev" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Sections">
+          <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#product">Product</a></li>
+            <li><a href="#result">Result</a></li>
+            <li><a href="#ingredients">Ingredients</a></li>
+            <li><a href="#design">Design</a></li>
+            <li><a href="#hair-types">Hair types</a></li>
+            <li><a href="#not-convinced">Not convinced?</a></li>
+            <li><a class="nav-cta" href="#waitlist">Waitlist</a></li>
+            <li><a href="#lookbook">Lookbook</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <a class="icon-btn" href="#waitlist" aria-label="Account: join the waitlist">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="8.2" r="3.7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.6 20.2c.9-3.9 3.9-6.1 7.4-6.1s6.5 2.2 7.4 6.1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+        <a class="icon-btn" href="coming-soon.html" aria-label="Shopping bag: coming soon">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5.2 8.3h13.6l-.9 12H6.1z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M8.8 8.3V7a3.2 3.2 0 0 1 6.4 0v1.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. INTRODUCTION -->
+    <section class="intro" id="introduction" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <h1 id="intro-title">Texture in a single press.</h1>
+        <p class="lead">Style every hair type, including fine and thin hair. Boost volume, build texture and hold your natural look all day.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary ripple" href="#waitlist">Join the waitlist</a>
+          <a class="text-link on-dark" href="#result">See the result</a>
+        </div>
+      </div>
+      <figure class="intro-media">
+        <img src="hero-3b2.webp" width="896" height="1120"
+             alt="A man presses cloudy hair styling powder onto his hair; a fine cloud of powder leaves the chrome bottle.">
+      </figure>
+    </section>
+
+    <!-- 2. PRODUCT -->
+    <section class="product" id="product" aria-labelledby="product-title">
+      <div class="section-head center">
+        <h2 id="product-title">cloudy hair styling powder</h2>
+        <p class="lead-sm">A weightless powder in a pocket-size aluminum pump.</p>
+      </div>
+      <figure class="product-figure">
+        <img src="product-6e.webp" width="465" height="1517" loading="lazy"
+             alt="The cloudy bottle standing upright: polished chrome, a pump cap and the words cloudy hair styling powder.">
+      </figure>
+    </section>
+
+    <!-- 3 + 4. RESULT and INGREDIENTS share one pinned bottle -->
+    <div class="stage-wrap" id="stage-wrap">
+      <div class="stage" aria-hidden="true">
+        <div class="stage-inner">
+          <div class="bottle" id="bottle">
+            <img class="bottle-a" src="bottle-2f.webp" width="864" height="1536" alt="">
+            <img class="bottle-b" src="bottle-2f3.webp" width="864" height="1536" alt="">
+            <span class="cap-glint"></span>
+          </div>
+        </div>
+        <canvas class="powder" id="powder"></canvas>
+        <svg class="leaders" id="leaders">
+          <path class="leader" id="leader-result" pathLength="1"/>
+          <circle class="leader-dot" id="dot-result-a" r="3.5"/>
+          <circle class="leader-dot" id="dot-result-b" r="3.5"/>
+          <path class="leader" id="leader-ing" pathLength="1"/>
+          <circle class="leader-dot" id="dot-ing-a" r="3.5"/>
+          <circle class="leader-dot" id="dot-ing-b" r="3.5"/>
+        </svg>
+      </div>
+
+      <div class="stage-content">
+        <!-- 3. RESULT -->
+        <section class="panel" id="result" aria-labelledby="result-title">
+          <img class="panel-mobile-img" src="bottle-2f.webp" width="864" height="1536" loading="lazy" alt="The cloudy bottle, tilted, with its pump facing forward.">
+          <div class="copy" data-leader="result">
+            <h2 id="result-title">The sweet spot between messy and styled.</h2>
+            <dl class="result-list">
+              <div>
+                <dt>Surfer hair look</dt>
+                <dd>Relaxed, slightly wild and well styled.</dd>
+              </div>
+              <div>
+                <dt>All-day hold</dt>
+                <dd>Stays where you put it from the first coffee to the last train, without going stiff.</dd>
+              </div>
+              <div>
+                <dt>Restylable all day</dt>
+                <dd>All-day flexibility. Rework your style whenever you feel like it, without a second application.</dd>
+              </div>
+              <div>
+                <dt>Natural finish</dt>
+                <dd>Nothing but natural. Maintains your hair&rsquo;s natural colour and appearance while subtly reducing shine for a clean, healthy-looking finish.</dd>
+              </div>
+            </dl>
+            <a class="btn btn-primary ripple" href="#waitlist">Join the waitlist</a>
+          </div>
+        </section>
+
+        <!-- 4. INGREDIENTS -->
+        <section class="panel" id="ingredients" aria-labelledby="ingredients-title">
+          <!-- Phone layout only: the same twist and powder burst as the pinned bottle on desktop -->
+          <figure class="mobile-twist">
+            <div class="bottle mt-bottle">
+              <img class="bottle-a" src="bottle-2f.webp" width="864" height="1536" loading="lazy" alt="">
+              <img class="bottle-b" src="bottle-2f3.webp" width="864" height="1536" loading="lazy" alt="The cloudy bottle with its cap twisted open, releasing a fine stream of powder.">
+              <span class="cap-glint"></span>
+            </div>
+            <canvas class="mt-powder" aria-hidden="true"></canvas>
+          </figure>
+          <div class="copy" data-leader="ing">
+            <h2 id="ingredients-title">Only four ingredients.</h2>
+            <p class="body-lg">Pure, clean and transparent. Every ingredient has one job, and we list them the way a lab would, so you know exactly what you&rsquo;re putting in your hair.</p>
+            <table class="ingredients-table">
+              <caption class="visually-hidden">Full ingredient list with CAS numbers and function</caption>
+              <thead>
+                <tr><th scope="col">Ingredient (INCI)</th><th scope="col">CAS No.</th><th scope="col">Function</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Silica Dimethyl Silylate<span>Ultra-light particles that create grip and volume.</span></th>
+                  <td class="cas">68611-44-9</td>
+                  <td>Texturizer</td>
+                </tr>
+                <tr>
+                  <th scope="row">Aluminum Starch Octenylsuccinate<span>A refined starch that absorbs oil for a natural finish.</span></th>
+                  <td class="cas">9087-61-0</td>
+                  <td>Oil absorbent</td>
+                </tr>
+                <tr>
+                  <th scope="row">VP/VA Copolymer<span>A flexible film that holds your style and lets you reshape it.</span></th>
+                  <td class="cas">25086-89-9</td>
+                  <td>Film former</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sodium Benzoate<span>Keeps the formula stable for the life of the bottle.</span></th>
+                  <td class="cas">532-32-1</td>
+                  <td>Preservative</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- 5. DESIGN -->
+    <section class="design" id="design" aria-labelledby="design-title">
+      <div class="section-head center">
+        <h2 id="design-title">Made to travel with you.</h2>
+        <p class="lead-sm">Precision-designed for a better styling experience.</p>
+      </div>
+      <figure class="design-band">
+        <span class="design-ext left" aria-hidden="true"></span>
+        <img src="design-2g2.webp" width="1024" height="1536" loading="lazy"
+             alt="Two cloudy bottles on white stone among chrome rings; the second shows the illuminated reservoir window on its side.">
+        <span class="design-ext right" aria-hidden="true"></span>
+      </figure>
+      <div class="features">
+        <article>
+          <h3>High-end aluminum</h3>
+          <p>A polished aluminum body that feels solid in the hand. Minimal, light and small enough for your carry-on, so it goes wherever you do.</p>
+        </article>
+        <article>
+          <h3>Powder pump</h3>
+          <p>One press releases a fine, even cloud that covers a wide area and lands right at the roots. No shaking powder into your palm, no mess.</p>
+        </article>
+        <article>
+          <h3>Reservoir bar</h3>
+          <p>A window on the side shows how much is left, so you reorder in time and never run out on the morning of an important date.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. HAIR TYPES -->
+    <section class="split hair" id="hair-types" aria-labelledby="hair-title">
+      <div class="split-copy">
+        <h2 id="hair-title">For all hair types. Works best on fine hair.</h2>
+        <p class="body-lg">Waxes and creams weigh fine hair down. A little powder lifts it from the root and keeps it there, without the weight.</p>
+        <h3 class="free-title">What&rsquo;s not inside</h3>
+        <ul class="free-from">
+          <li>No alcohol</li>
+          <li>No perfume</li>
+          <li>No sulfates</li>
+          <li>No parabens</li>
+          <li>No silicones</li>
+        </ul>
+        <p class="body">Nothing that dries, irritates or coats. No risk of irritation or damage, so your scalp and hair stay as healthy as they are.</p>
+      </div>
+      <figure class="split-media">
+        <img src="model-back-3a2.webp" width="832" height="1248" loading="lazy"
+             alt="Seen from behind, a man with textured blond hair holds the cloudy bottle near his head.">
+      </figure>
+    </section>
+
+    <!-- 7. NOT CONVINCED? -->
+    <section class="split convinced" id="not-convinced" aria-labelledby="convinced-title">
+      <figure class="split-media rounded">
+        <img src="escalator.webp" width="1152" height="1536" loading="lazy"
+             alt="On an escalator, a hand holds the cloudy bottle next to an aluminum carry-on suitcase.">
+      </figure>
+      <div class="split-copy">
+        <h2 id="convinced-title">Not convinced? Delivery is on us.</h2>
+        <p class="body-lg">Every order ships free. Try it without paying a cent for delivery.</p>
+        <a class="btn btn-primary ripple" href="#waitlist">Join the waitlist</a>
+      </div>
+    </section>
+
+    <!-- 8. WAITLIST -->
+    <section class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
+      <h2 id="waitlist-title">Be the first to try cloudy.</h2>
+      <p class="lead-sm">Join the waitlist and we&rsquo;ll e-mail you the moment it launches.</p>
+      <form class="signup" data-source="waitlist" novalidate>
+        <label for="waitlist-email">E-mail address</label>
+        <div class="signup-row">
+          <input id="waitlist-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-describedby="waitlist-msg">
+          <button class="btn btn-primary ripple" type="submit">Join the waitlist</button>
+        </div>
+        <p class="form-msg" id="waitlist-msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="fine">One e-mail at launch. Unsubscribe anytime.</p>
+    </section>
+
+    <!-- 9. LOOKBOOK -->
+    <section class="lookbook" id="lookbook" aria-labelledby="lookbook-title">
+      <div class="lookbook-head">
+        <h2 id="lookbook-title">Lookbook</h2>
+        <div class="lookbook-controls">
+          <button class="chip-btn" type="button" data-dir="-1" aria-label="Previous picture" aria-controls="lookbook-track">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="chip-btn" type="button" data-dir="1" aria-label="Next picture" aria-controls="lookbook-track">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m9.5 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <ul class="lookbook-track" id="lookbook-track" tabindex="0" aria-label="Lookbook pictures, scroll sideways">
+        <li><img src="look-apple.webp" width="1292" height="1218" loading="lazy" alt="The bottle beside a MacBook and a cup of coffee on a soft grey blanket."></li>
+        <li><img src="look-bathroom.webp" width="864" height="1536" loading="lazy" alt="A warm stone bathroom with cloudy on the vanity."></li>
+        <li><img src="look-essentials.webp" width="1067" height="1600" loading="lazy" alt="cloudy on a marble tray with everyday essentials: a phone, wireless earbuds and a steel watch."></li>
+        <li><img src="look-2b.webp" width="1216" height="1520" loading="lazy" alt="cloudy on a brushed steel plinth in a bright high-rise room."></li>
+        <li class="look-end">
+          <img src="cloudy-wordmark.svg" alt="cloudy" width="120" height="39">
+          <p>Ready when you are.</p>
+          <a class="btn btn-primary ripple" href="#waitlist">Join the waitlist</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- END -->
+    <section class="end" aria-label="cloudy">
+      <img src="end-2e3.webp" width="1344" height="756" loading="lazy"
+           alt="The cloudy bottle standing on the right, in sweeping waves of white light on black.">
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <ul>
+        <li><a href="mailto:connect@coast-cosmetics.com">Contact</a></li>
+        <li><a href="mailto:connect@coast-cosmetics.com?subject=Support">Support</a></li>
+      </ul>
+      <ul>
+        <li><a href="shipping.html">Shipping policy</a></li>
+        <li><a href="returns.html">Return policy</a></li>
+      </ul>
+      <ul>
+        <li><a href="#" rel="noopener">Instagram</a></li>
+        <li><a href="#" rel="noopener">TikTok</a></li>
+      </ul>
+      <ul>
+        <li><a href="legal.html">Legal</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+      </ul>
+      <form class="signup footer-signup" data-source="footer" novalidate>
+        <label for="footer-email">E-mail updates</label>
+        <div class="signup-row">
+          <input id="footer-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-describedby="footer-msg">
+          <button class="btn btn-small" type="submit">Sign up</button>
+        </div>
+        <p class="form-msg" id="footer-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <p class="copyright">&copy; 2026 cloudy. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
